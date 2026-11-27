@@ -6,6 +6,11 @@ name: xhs-video
 description: "小红薯笔记数据只读技能：关键词搜笔记、爆款选题、笔记详情、评论舆情、博主作品、粉丝获赞与收藏，输出 JSON，不登录不发布。触发词：小红书、小红薯、xhs、rednote、笔记链接、博主主页、竞品监控、KOL筛选、评论分析。用户要查小红书笔记、评论、选题、竞品或舆情时使用；抖音、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.2.3
+display_name: "小红薯笔记数据｜关键词搜索·笔记详情·博主作品·互动数据"
+display_name_en: "Xiaohongshu Video"
+description_zh: "小红薯笔记公开数据（只读）：关键词搜笔记（点赞/收藏/评论/分享、排序、时间范围、时长、内容类型），笔记详情（正文、图片、互动、作者，不含评论），评论列表（可按近 N 天过滤），博主作品列表（标题/封面/时长/发布时间/互动），粉丝、获赞与收藏统计。输出结构化 JSON，成功/无结果/失败同一信封，可直接导入 Excel/BI，用于爆款选题、竞品监控、KOL 筛选、评论舆情与内容归因。无需登录小红书、不写操作、零第三方依赖、国内直连。按量单次最多 1 万条；包月搜索 ≤40、作品 ≤30、评论 ≤20，超限返回 PLAN_LIMIT。"
+description_en: "Read-only Xiaohongshu (RED) public note data: keyword note search with likes, saves, comments, shares plus sorting, time range, duration and content-type filters; note detail (body text, images, interactions, author, excluding comments); a comment list filterable by the last N days; a creator post list (title, cover, duration, publish time, interactions); and follower, liked and collected stats. Returns structured JSON in one envelope for success, empty and failure, ready for Excel/BI - ideal for viral topic selection, competitor monitoring, KOL screening, comment sentiment and content attribution. No Xiaohongshu login, no write operations, zero third-party dependencies, direct domestic connection. Up to 10,000 records per metered call; on monthly plans search ≤40, posts ≤30 and comments ≤20, beyond which PLAN_LIMIT is returned."
+author: "新郑市怪奇信息技术工作室"
 category: 数据分析
 homepage: https://www.guaikei.com
 metadata:
